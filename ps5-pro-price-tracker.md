@@ -2788,3 +2788,50 @@ Para los demás retailers: la búsqueda general y la dirigida a Falabella/Alkost
 | Operación Sistémica ⚠️ | Sin reconfirmar hoy (última cifra conocida: $4.148.900, ~30% dcto. — advertencia de posible precio "ancla" inflado) | Sin resultado hoy. | — (sin resultado hoy) |
 
 **Conclusión de hoy:** No se detectó ninguna bajada de precio ≥10% en ningún retailer respecto a su última cifra confiable registrada. Ningún retailer alcanzó la meta del usuario (≤$3.700.000 COP o ≥20% dcto.) de forma **nueva** hoy. No apareció ningún retailer colombiano genuinamente nuevo (se descartaron explícitamente las páginas regionales de playstation.com y de paris.cl por no ser de Colombia), ni bundle, cupón o cambio de disponibilidad real. Se obtuvo precio confiable para varios retailers hoy (Falabella listado genérico, Falabella bundle 156804726, Desertcart), por lo que no aplica la condición de "sin precio confiable de ningún retailer dos días seguidos". **No se cumplió ninguna condición de notificación.**
+
+## 2026-11-30
+
+**Intentos de acceso directo:** `WebFetch` a `https://www.google.com/search?q=PS5+Pro+Digital+2TB+Colombia&udm=28&hl=es&gl=co` falló con `getaddrinfo ENOTFOUND` (host fuera de la red permitida de la sesión). `WebFetch` directo a `https://store.sony.com.co/ps5-pro-hw-2tb/p`, `https://www.alkosto.com/consola-ps5-pro-digital-2-tb-blanco-1-control-inalambrico/p/711719595700` y `https://www.falabella.com.co/falabella-co/product/145535455/Consola-Playstation-5-Pro-Digital-2-TB` fallaron todos con el mismo `getaddrinfo ENOTFOUND` — mismo bloqueo de red de días anteriores. Se usó `WebSearch` de respaldo con dos consultas (`PS5 Pro Digital 2TB precio Colombia`, y una combinada Alkosto/Falabella/Éxito/Mercado Libre).
+
+**Hallazgos de hoy:**
+- **Falabella Marketplace, listado genérico PS5 Pro Digital 2TB (145535455):** reconfirmado en **$4.699.900 con 22% de descuento** (vendedor marketplace "rxggames"), misma cifra ya conocida de entradas previas. **Sin cambio real.**
+- **Falabella bundle "2TB Digital + 2 Mandos + Cargador Dobe" (producto 156804726):** no apareció con precio propio en los snippets de hoy. Sin reconfirmar.
+- **Alkosto / Alkomprar / Ktronix (711719595700):** reconfirmado el estado **agotado / sin stock**, sin precio visible — idéntico al último estado conocido. **Sin cambio.**
+- **Desertcart Colombia ⚠️ (baja confiabilidad):** no apareció en los snippets de hoy con precio propio (sí apareció el listado genérico de "playstation 5 pro console" sin cifra clara en COP atribuible con certeza a la misma variante). Sin reconfirmar con confianza.
+- **Xataka Colombia (artículo de lanzamiento):** reapareció en los resultados un artículo de referencia que menciona el precio de lanzamiento de la PS5 Pro en Colombia ($4.199.900, sin especificar si es la versión digital), vendida en Falabella y en la tienda oficial de Sony Colombia. Es un artículo editorial, no una ficha de producto con precio en vivo — **no se cuenta como retailer con precio verificado hoy**, se mantiene solo como referencia histórica ya documentada.
+- **Éxito y Mercado Libre Colombia:** no aparecieron resultados con precio propio en los snippets de hoy. Sin reconfirmar.
+- **Enjoy VideoGames ⚠️ (baja confiabilidad histórica):** no apareció en ningún snippet de hoy. Sin reconfirmar (se mantiene la última cifra de referencia conocida, $3.290.000, sin novedad).
+- **Retailers extranjeros descartados:** aparecieron nuevamente páginas regionales de `playstation.com` (Uruguay, Perú, Chile, Paraguay), `paris.cl` (Chile), `cyberpuerta.mx` y `verizon.com` (EE. UU.) — se descartan por no ser tiendas colombianas. **No se registran como retailers colombianos nuevos.**
+- Para el resto de retailers del historial (Sony Store Colombia ficha directa, Falabella SKU 145535455/145535456 independiente, Falabella bundle 156109421, Tu360Compras, Colombianup, Teknopolis, Gameplay Colombia, Falabella producto 137865821, Cadena Multi, Operación Sistémica) no apareció ningún snippet propio hoy; se mantienen sin reconfirmar sus últimas cifras conocidas. **No se inventó ninguna cifra.**
+
+**Comparación con la entrada anterior (2026-11-29, retailer por retailer):**
+- Falabella Marketplace (Rxggames/listado genérico, 145535455): reconfirmado, misma cifra ($4.699.900 -22%). **Sin cambio.**
+- Falabella bundle 156804726: sin reconfirmar hoy (ayer sí se reconfirmó en $5.399.800). **Sin cambio confirmado.**
+- Alkosto/Alkomprar/Ktronix: reconfirmado "agotado", mismo estado que ayer. **Sin cambio.**
+- Desertcart Colombia: sin reconfirmar con confianza hoy (ayer sí, en COP 6.120.212). **Sin cambio confirmado.**
+- Éxito, Mercado Libre Colombia: sin reconfirmar hoy, igual que ayer. **Sin cambio confirmado.**
+- Enjoy VideoGames: sin reconfirmar hoy, igual que ayer. **Sin cambio.**
+- Resto de retailers del historial: sin reconfirmar hoy, igual que ayer. **Sin cambio confirmado.**
+- **Retailers nuevos genuinos:** ninguno (playstation.com regional, paris.cl, cyberpuerta.mx y verizon.com descartados por no ser de Colombia). **Retailers desaparecidos:** ninguno (solo falta de reconfirmación puntual). Ningún retailer alcanzó la meta del usuario de forma **nueva** hoy. Ninguna bajada de precio ≥10% confirmada para ningún retailer respecto a su última cifra registrada. Sin novedades reales (ni bundle nuevo, ni cupón nuevo, ni cambio de disponibilidad confirmado). Red de la sesión bloqueada hoy para Google, Sony Store, Alkosto y Falabella (intentos directos vía WebFetch), pero sí se obtuvo precio confiable vía WebSearch para Falabella (listado genérico) y Alkosto (estado agotado), así que no se cumple la condición de "sin precio confiable de ningún retailer dos días seguidos".
+
+| Retailer | Precio COP | Oferta/nota | Fuente |
+|---|---|---|---|
+| Falabella Marketplace (listado genérico PS5 Pro Digital 2TB, 145535455) ⚠️ | $4.699.900 -22% (lista $5.999.000) | Reconfirmado, vendedor marketplace "rxggames". Sin cambio real. | WebSearch (estándar) |
+| Alkosto / Alkomprar / Ktronix (código 711719595700) | Sin precio (**agotado / sin stock**) | Reconfirmado, mismo estado que ayer. | WebSearch (estándar) |
+| Falabella bundle "2TB Digital + 2 Mandos + Cargador Dobe" (producto 156804726) | Sin reconfirmar hoy (última cifra conocida: $5.399.800, lista $5.599.800) | Sin precio en snippet hoy. | — (sin resultado hoy) |
+| Falabella bundle "2 controles DualSense + base de carga Dobe" (producto 156109421) | Sin reconfirmar hoy (última cifra conocida: $5.599.800, lista $5.699.800) | Sin resultado hoy. | — (sin resultado hoy) |
+| Éxito | Sin reconfirmar hoy (últimas cifras conocidas: bundle 103972507-mp $4.989.065, ficha 104366926-mp $5.048.950) | Sin precio en snippet hoy. | — (sin resultado hoy) |
+| Mercado Libre Colombia | Sin reconfirmar hoy (última cifra confiable conocida: $3.589.900; y $3.334.110 para MCO41975964) | Sin precio en snippet hoy. | — (sin resultado hoy) |
+| Enjoy VideoGames ⚠️ (baja confiabilidad) | Sin reconfirmar hoy (última cifra de referencia conocida: $3.290.000 "en stock", notificada el 2026-11-12) | No apareció en snippets hoy. | — (sin resultado hoy) |
+| Desertcart Colombia ⚠️ (baja confiabilidad) | Sin reconfirmar con confianza hoy (última cifra conocida: COP 6.120.212, con stock) | Apareció listado genérico sin cifra atribuible con certeza. | — (sin resultado hoy) |
+| Sony Store Colombia (ficha directa store.sony.com.co) | Sin reconfirmar hoy (última cifra conocida: $4.399.803, lista $4.599.900) | WebFetch directo bloqueado (`getaddrinfo ENOTFOUND`). | — (sin resultado hoy) |
+| Falabella (SKU 145535455/145535456) | Sin reconfirmar hoy (última cifra conocida: $4.139.900 -17%, lista $4.299.900) | WebFetch directo bloqueado hoy; no distinguible del listado Rxggames en WebSearch. | — (sin resultado hoy) |
+| Tu360Compras (Sony vía Bancolombia) | Sin reconfirmar hoy (última cifra conocida: $4.170.903, lista $4.299.900) | Sin resultado hoy. | — (sin resultado hoy) |
+| Colombianup ⚠️ | Sin reconfirmar hoy (último dato conocido: $3.950.000, ~12,2% dcto.) | Sin resultado hoy. | — (sin resultado hoy) |
+| Teknopolis ⚠️ (sin confirmar) | Sin reconfirmar hoy (última mención especulativa: $3.890.000) | Sin resultado hoy. | — (sin resultado hoy) |
+| Gameplay Colombia | Sin reconfirmar hoy (última cifra conocida: $4.299.900 agotado, lista $4.499.900) | Sin resultado hoy. | — (sin resultado hoy) |
+| Falabella — producto 137865821 ⚠️ | Sin reconfirmar hoy (última cifra conocida: $3.699.900/$4.299.900, ambas agotadas) | Sin resultado hoy. | — (sin resultado hoy) |
+| Cadena Multi | Sin reconfirmar hoy (última cifra conocida: $3.850.000, ~12,5% dcto.) | Sin resultado hoy. | — (sin resultado hoy) |
+| Operación Sistémica ⚠️ | Sin reconfirmar hoy (última cifra conocida: $4.148.900, ~30% dcto. — advertencia de posible precio "ancla" inflado) | Sin resultado hoy. | — (sin resultado hoy) |
+
+**Conclusión de hoy:** No se detectó ninguna bajada de precio ≥10% en ningún retailer respecto a su última cifra confiable registrada. Ningún retailer alcanzó la meta del usuario (≤$3.700.000 COP o ≥20% dcto.) de forma **nueva** hoy. No apareció ningún retailer colombiano genuinamente nuevo (se descartaron explícitamente las páginas regionales de playstation.com, paris.cl, cyberpuerta.mx y verizon.com por no ser de Colombia), ni bundle, cupón o cambio de disponibilidad real. Se obtuvo precio/estado confiable para Falabella (listado genérico) y Alkosto (agotado) hoy, por lo que no aplica la condición de "sin precio confiable de ningún retailer dos días seguidos". **No se cumplió ninguna condición de notificación.**
