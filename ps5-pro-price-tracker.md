@@ -2835,3 +2835,53 @@ Para los demás retailers: la búsqueda general y la dirigida a Falabella/Alkost
 | Operación Sistémica ⚠️ | Sin reconfirmar hoy (última cifra conocida: $4.148.900, ~30% dcto. — advertencia de posible precio "ancla" inflado) | Sin resultado hoy. | — (sin resultado hoy) |
 
 **Conclusión de hoy:** No se detectó ninguna bajada de precio ≥10% en ningún retailer respecto a su última cifra confiable registrada. Ningún retailer alcanzó la meta del usuario (≤$3.700.000 COP o ≥20% dcto.) de forma **nueva** hoy. No apareció ningún retailer colombiano genuinamente nuevo (se descartaron explícitamente las páginas regionales de playstation.com, paris.cl, cyberpuerta.mx y verizon.com por no ser de Colombia), ni bundle, cupón o cambio de disponibilidad real. Se obtuvo precio/estado confiable para Falabella (listado genérico) y Alkosto (agotado) hoy, por lo que no aplica la condición de "sin precio confiable de ningún retailer dos días seguidos". **No se cumplió ninguna condición de notificación.**
+
+## 2026-12-01
+
+**Intentos de acceso directo:** `WebFetch` a `https://www.google.com/search?q=PS5+Pro+Digital+2TB+Colombia&udm=28&hl=es&gl=co` falló con `getaddrinfo ENOTFOUND` (host fuera de la red permitida de la sesión); no se reintentó la consulta alternativa `sony+ps5+pro` por ser el mismo host bloqueado. `WebFetch` directo a `https://store.sony.com.co/ps5-pro-hw-2tb/p` y `https://www.alkosto.com/consola-ps5-pro-digital-2-tb-blanco-1-control-inalambrico/p/711719595700` también fallaron con el mismo `getaddrinfo ENOTFOUND` — mismo bloqueo de red de días anteriores, sin cambios. Se usó `WebSearch` de respaldo con cuatro consultas (`PS5 Pro Digital 2TB precio Colombia`; Alkosto/Falabella/Éxito/Mercado Libre combinada; `site:exito.com PS5 Pro Digital 2TB precio`; Mercado Libre Colombia específica).
+
+**Hallazgos de hoy:**
+- **Falabella Marketplace, listado genérico PS5 Pro Digital 2TB (145535455, vendedor "rxggames"):** reconfirmado en **$4.699.900 con 22% de descuento** (lista $5.999.000), misma cifra ya conocida; el nombre comercial del snippet sigue mostrando la variante ambigua "Playstation 5 Digital Bundle + GT7 + Astro Bot" ya documentada en entradas previas. **Sin cambio real.**
+- **Falabella bundle "2TB Digital + 2 Mandos + Cargador Dobe" (producto 156804726):** reconfirmado en **$5.399.800** (lista $5.599.800), misma cifra que el último dato conocido. **Sin cambio confirmado.**
+- **Falabella bundle "2 controles DualSense + base de carga Dobe" (producto 156109421):** apareció solo como título en los resultados, sin precio en snippet hoy. Sin reconfirmar.
+- **Alkosto / Alkomprar / Ktronix (711719595700):** reconfirmado el estado **agotado / sin stock** ("Producto agotado"), sin precio visible — idéntico al último estado conocido. **Sin cambio confirmado.**
+- **Éxito:** no apareció ningún resultado propio para la PS5 Pro Digital 2TB ni con `site:exito.com` ni en las demás consultas; sí apareció una ficha distinta (PS5 Slim 1TB Digital, variante diferente, no comparable) sin fecha ni claridad sobre cuál de sus dos cifras es la vigente. Sin reconfirmar la PS5 Pro Digital 2TB.
+- **Mercado Libre Colombia:** no apareció ningún snippet con precio propio en COP hoy (solo video-clips de producto sin precio, igual que entradas anteriores). Sin reconfirmar.
+- **Desertcart Colombia ⚠️ (baja confiabilidad):** apareció en el listado de enlaces pero sin precio propio en el snippet de hoy. Sin reconfirmar con confianza.
+- **Enjoy VideoGames ⚠️ (baja confiabilidad histórica):** apareció solo el enlace a su página de categoría, sin precio en snippet. Sin reconfirmar (se mantiene la última cifra de referencia conocida, $3.290.000, sin novedad).
+- **Referencia editorial reaparecida:** el artículo de Xataka Colombia sobre el lanzamiento ($4.199.900, sin especificar variante, vendida en Falabella y Sony Store Colombia) volvió a aparecer en los resultados; se mantiene como referencia histórica, no como precio en vivo verificado hoy.
+- **Retailers extranjeros descartados:** aparecieron de nuevo Pacifiko (Guatemala), paris.cl (Chile), cyberpuerta.mx (México), espanol.verizon.com (EE. UU.), Costco México, Sodimac Perú, Best Buy (EE. UU.) y tradeinn.com — ninguno es tienda colombiana. **No se registran como retailers colombianos nuevos.**
+- Para el resto de retailers del historial (Sony Store Colombia ficha directa, Falabella SKU 145535455/145535456 independiente, Tu360Compras, Colombianup, Teknopolis, Gameplay Colombia, Falabella producto 137865821, Cadena Multi, Operación Sistémica) no apareció ningún snippet propio hoy; se mantienen sin reconfirmar sus últimas cifras conocidas. **No se inventó ninguna cifra.**
+
+**Comparación con la entrada anterior (2026-11-30, retailer por retailer):**
+- Falabella Marketplace (listado genérico, 145535455): reconfirmado, misma cifra ($4.699.900 -22%). **Sin cambio.**
+- Falabella bundle 156804726: reconfirmado hoy en $5.399.800 (ayer no se había podido reconfirmar). **Sin cambio real** (misma cifra que la última conocida).
+- Falabella bundle 156109421: sin reconfirmar hoy, igual que ayer. **Sin cambio confirmado.**
+- Alkosto/Alkomprar/Ktronix: reconfirmado "agotado", mismo estado que ayer. **Sin cambio.**
+- Éxito, Mercado Libre Colombia: sin reconfirmar hoy, igual que ayer. **Sin cambio confirmado.**
+- Desertcart Colombia: sin reconfirmar con confianza hoy, igual que ayer. **Sin cambio confirmado.**
+- Enjoy VideoGames: sin reconfirmar hoy, igual que ayer. **Sin cambio.**
+- Resto de retailers del historial: sin reconfirmar hoy, igual que ayer. **Sin cambio confirmado.**
+- **Retailers nuevos genuinos:** ninguno (todos los extranjeros descartados por no ser de Colombia). **Retailers desaparecidos:** ninguno (solo falta de reconfirmación puntual). Ningún retailer alcanzó la meta del usuario de forma **nueva** hoy. Ninguna bajada de precio ≥10% confirmada para ningún retailer respecto a su última cifra registrada. Sin novedades reales (ni bundle nuevo, ni cupón nuevo, ni cambio de disponibilidad confirmado). Red de la sesión bloqueada hoy para Google, Sony Store y Alkosto (intentos directos vía WebFetch), pero sí se obtuvo precio confiable vía WebSearch para Falabella (listado genérico y bundle 156804726) y Alkosto (estado agotado), así que no se cumple la condición de "sin precio confiable de ningún retailer dos días seguidos".
+
+| Retailer | Precio COP | Oferta/nota | Fuente |
+|---|---|---|---|
+| Falabella Marketplace (listado genérico PS5 Pro Digital 2TB, 145535455) ⚠️ | $4.699.900 -22% (lista $5.999.000) | Reconfirmado, vendedor marketplace "rxggames". Sin cambio real. | WebSearch (estándar) |
+| Falabella bundle "2TB Digital + 2 Mandos + Cargador Dobe" (producto 156804726) | $5.399.800 (lista $5.599.800) | Reconfirmado, sin cambio. | WebSearch (estándar) |
+| Alkosto / Alkomprar / Ktronix (código 711719595700) | Sin precio (**agotado / sin stock**) | Reconfirmado, mismo estado que ayer. | WebSearch (estándar) |
+| Falabella bundle "2 controles DualSense + base de carga Dobe" (producto 156109421) | Sin reconfirmar hoy (última cifra conocida: $5.599.800, lista $5.699.800) | Apareció en título sin precio en snippet. | — (sin resultado hoy) |
+| Éxito | Sin reconfirmar hoy (últimas cifras conocidas: bundle 103972507-mp $4.989.065, ficha 104366926-mp $5.048.950) | Sin precio en snippet hoy, ni con `site:exito.com`. | — (sin resultado hoy) |
+| Mercado Libre Colombia | Sin reconfirmar hoy (última cifra confiable conocida: $3.589.900; y $3.334.110 para MCO41975964) | Sin precio en snippet hoy. | — (sin resultado hoy) |
+| Enjoy VideoGames ⚠️ (baja confiabilidad) | Sin reconfirmar hoy (última cifra de referencia conocida: $3.290.000 "en stock", notificada el 2026-11-12) | Solo apareció el enlace de categoría, sin precio en snippet. | — (sin resultado hoy) |
+| Desertcart Colombia ⚠️ (baja confiabilidad) | Sin reconfirmar con confianza hoy (última cifra conocida: COP 6.120.212, con stock) | Apareció en listado de enlaces sin cifra en snippet. | — (sin resultado hoy) |
+| Sony Store Colombia (ficha directa store.sony.com.co) | Sin reconfirmar hoy (última cifra conocida: $4.399.803, lista $4.599.900) | WebFetch directo bloqueado (`getaddrinfo ENOTFOUND`). | — (sin resultado hoy) |
+| Falabella (SKU 145535455/145535456) | Sin reconfirmar hoy (última cifra conocida: $4.139.900 -17%, lista $4.299.900) | No distinguible del listado Rxggames en WebSearch hoy. | — (sin resultado hoy) |
+| Tu360Compras (Sony vía Bancolombia) | Sin reconfirmar hoy (última cifra conocida: $4.170.903, lista $4.299.900) | Sin resultado hoy. | — (sin resultado hoy) |
+| Colombianup ⚠️ | Sin reconfirmar hoy (último dato conocido: $3.950.000, ~12,2% dcto.) | Sin resultado hoy. | — (sin resultado hoy) |
+| Teknopolis ⚠️ (sin confirmar) | Sin reconfirmar hoy (última mención especulativa: $3.890.000) | Sin resultado hoy. | — (sin resultado hoy) |
+| Gameplay Colombia | Sin reconfirmar hoy (última cifra conocida: $4.299.900 agotado, lista $4.499.900) | Sin resultado hoy. | — (sin resultado hoy) |
+| Falabella — producto 137865821 ⚠️ | Sin reconfirmar hoy (última cifra conocida: $3.699.900/$4.299.900, ambas agotadas) | Sin resultado hoy. | — (sin resultado hoy) |
+| Cadena Multi | Sin reconfirmar hoy (última cifra conocida: $3.850.000, ~12,5% dcto.) | Sin resultado hoy. | — (sin resultado hoy) |
+| Operación Sistémica ⚠️ | Sin reconfirmar hoy (última cifra conocida: $4.148.900, ~30% dcto. — advertencia de posible precio "ancla" inflado) | Sin resultado hoy. | — (sin resultado hoy) |
+
+**Conclusión de hoy:** No se detectó ninguna bajada de precio ≥10% en ningún retailer respecto a su última cifra confiable registrada. Ningún retailer alcanzó la meta del usuario (≤$3.700.000 COP o ≥20% dcto.) de forma **nueva** hoy. No apareció ningún retailer colombiano genuinamente nuevo (se descartaron explícitamente Pacifiko, paris.cl, cyberpuerta.mx, Verizon España, Costco México, Sodimac Perú, Best Buy y tradeinn.com por no ser de Colombia), ni bundle, cupón o cambio de disponibilidad real. Se obtuvo precio/estado confiable para Falabella (listado genérico y bundle 156804726) y Alkosto (agotado) hoy, por lo que no aplica la condición de "sin precio confiable de ningún retailer dos días seguidos". **No se cumplió ninguna condición de notificación.**
